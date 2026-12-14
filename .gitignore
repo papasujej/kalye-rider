@@ -1,0 +1,6 @@
+out/
+*.class
+.DS_Store
+kalye_rider_save.properties
+.idea/
+*.iml
